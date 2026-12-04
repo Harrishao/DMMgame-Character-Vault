@@ -1,6 +1,6 @@
 # DMMgame Character Vault
 
-> 基于原仓库 Commit `c721746` 加入了对鸡渊的翻译功能支持，翻译源为 https://github.com/anosu/dotabyss-translation
+> 基于原仓库 Commit `c721746` 加入了对鸡渊的翻译功能支持，翻译源为 https://raw.giteeusercontent.com/inv1ncible/quiet-rapture/raw/master/Backroom
 
 > 项目运行时从翻译源获取翻译数据，此仓库不持有任何翻译源的翻译数据和版权，相关作者不对本仓库做出背书
 
